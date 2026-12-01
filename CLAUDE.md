@@ -20,7 +20,7 @@ Este repo vive na conta GitHub **`linnoff88-dev`**.
   padrêo `guia/` de projeto).
 - `assets/learn.css` + `assets/learn.js` — camada de aprendizagem compartilhada.
 - Download da skill (`.skill`) nêo fica mais aqui — os 3 botões de download
-  apontam pro guia em `videos-edit-cria` (`https://linnoff88-dev.github.io/arckhe-/guia/`).
+  apontam pro guia em `videos-edit-cria` (`https://linnoff88-dev.github.io/arckhe-videos-edit-curso/guia/`).
 
 ## Deploy = sempre via git
 

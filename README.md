@@ -1,32 +1,21 @@
-ï»¿# Forja Reel ê¢â¬â Curso
+[![arckhe-videos-edit-curso — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-videos-edit-curso/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Forja Reel — Curso
 
-
-Curso completo sobre o **Forja Reel**: uma meta-skill que pega um vêÂ­deo bruto (com cortes, silêÂªncios e erros) e devolve um reel profissional ê¢â¬â corte limpo, motion graphics, B-roll real, legendas e SFX ê¢â¬â sem vocêÂª abrir um editor de vêÂ­deo. Em vez de ser um editor pronto, ela te entrevista e **gera o seu prêÂ³prio editor**, com a sua identidade.
+Curso completo sobre o **Forja Reel**: uma meta-skill que pega um vídeo bruto (com cortes, silêncios e erros) e devolve um reel profissional — corte limpo, motion graphics, B-roll real, legendas e SFX — sem você abrir um editor de vídeo. Em vez de ser um editor pronto, ela te entrevista e **gera o seu próprio editor**, com a sua identidade.
 
 ## Trilhas
-- **T1 êÂ· Fundamento** ê¢â¬â o que êÂ©, o problema que resolve e o que muda no seu jeito de editar.
-- **T2 êÂ· A skill por dentro** ê¢â¬â as 5 fases do motor, comportas de qualidade, scripts e revisor.
-- **T3 êÂ· Como usar** ê¢â¬â stack e instalaêÂ§êÂ£o, entrevista de 8 blocos, gerar sua skill e o primeiro reel.
-- **T4 êÂ· Exemplos prêÂ¡ticos** ê¢â¬â as 6 receitas, o cold open, o fluxo real ponta a ponta e o checklist de qualidade.
+- **T1 · Fundamento** — o que é, o problema que resolve e o que muda no seu jeito de editar.
+- **T2 · A skill por dentro** — as 5 fases do motor, comportas de qualidade, scripts e revisor.
+- **T3 · Como usar** — stack e instalação, entrevista de 8 blocos, gerar sua skill e o primeiro reel.
+- **T4 · Exemplos práticos** — as 6 receitas, o cold open, o fluxo real ponta a ponta e o checklist de qualidade.
 
 ## Como abrir
-Abra o `index.html` na raiz (ou acesse pelo GitHub Pages). Curso self-contained: HTML + Tailwind (CDN) + JS inline, com camada de aprendizagem (progresso, anotaêÂ§êÂµes, temas) ê¢â¬â funciona offline.
+Abra o `index.html` na raiz (ou acesse pelo GitHub Pages). Curso self-contained: HTML + Tailwind (CDN) + JS inline, com camada de aprendizagem (progresso, anotações, temas) — funciona offline.
 
 ## Baixar a skill
 A skill Forja Reel (com download pronto e guia de uso) vive em
-[linnoff88-dev/videos-edit-cria](https://linnoff88-dev.github.io/arckhe-/guia/).
+[linnoff88-dev/videos-edit-cria](https://linnoff88-dev.github.io/arckhe-videos-edit-curso/guia/).
 
 ---
-Feito para a comunidade êÂ· [ARCKHÉ AI](https://ARCKHÉ AI)
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Feito para a comunidade · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-videos-edit-curso)
