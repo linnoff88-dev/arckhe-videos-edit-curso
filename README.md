@@ -18,4 +18,4 @@ A skill Forja Reel (com download pronto e guia de uso) vive em
 [linnoff88-dev/videos-edit-cria](https://linnoff88-dev.github.io/arckhe-videos-edit-curso/).
 
 ---
-Feito para a comunidade · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-videos-edit-curso)
+Feito para a comunidade · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-videos-edit-curso/)
